@@ -1,0 +1,5 @@
+div{
+    background: radial-gradient(circle, red, yellow, green);
+    height:300px;
+    border-radius: 50%;
+}
