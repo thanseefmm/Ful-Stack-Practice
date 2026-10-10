@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+   
+    <title>LankaDrive Auto Sales - Home</title>
+    <link rel="stylesheet" href="css/css.css" />
+      <style>
+      .contact-grid {display:grid;
+		     grid-template-columns:1fr 1fr;
+		     gap:2rem;}
+      .contact-details, .contact-form {
+					background:#fff;
+				      	padding:1rem;
+					border-radius:10px;
+					box-shadow:0 2px 10px rgba(0,0,0,.1); }
+      .contact-form label {
+			     display:block;
+			     margin:0.7rem 0 0.2rem;
+			     font-weight:600;}
+      .contact-form input, .contact-form textarea, .contact-form select {
+									  width:100%;
+									  padding:0.6rem;
+									  border:1px solid #ccc;border-radius:6px;}
+      .contact-form button {
+			     margin-top:1rem;
+			     background:#ff6900;
+			     color:#fff;
+	   		     padding:0.7rem 1.1rem;
+			     border:none;border-radius:6px;
+			     cursor:pointer; 		}
+      
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <div class="brand">
+          <img src="photo/logo.png" alt="LankaDrive Logo" class="logo" />
+          <div>
+            <h1>LankaDrive Auto Sales</h1>
+            <p>Premium imported, reconditioned and used vehicles in Sri Lanka</p>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <a href="home.html" class="active">Home</a>		    
+          <a href="about.html">About Us</a>
+          <a href="vehicles.html">Vehicles</a>
+          <a href="services.html">Services</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+     <main class="container">
+      <section class="section">
+        <h2>Contact Us</h2>
+        <div class="contact-grid">
+          <div class="contact-details">
+            <h3>Company Contact Details</h3>
+            <p><strong>Address:</strong> 123 Colombo Road, Colombo, Sri Lanka</p>
+            <p><strong>Phone:</strong> +94 11 123 4567 | +94 77 987 6543</p>
+            <p><strong>Email:</strong> info@lankadrive.lk</p>
+            <p><strong>Working Hours:</strong> Mon - Sat 8:30am - 6:30pm</p>
+          </div>
+
+          <div class="contact-form">
+            <h3>Inquiry Form</h3>
+            <form>
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Your email" required />
+
+              <label for="phone">Contact Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g., +94 77 123 4567" required />
+
+              <label for="vehicle">Vehicle Interested In</label>
+              <select id="vehicle" name="vehicle" required>
+                <option value="">Select vehicle</option>
+                <option value="toyota-rav4">Toyota RAV4</option>
+                <option value="nissan-sylphy">Nissan Sylphy</option>
+                <option value="mitsubishi-l200">Mitsubishi L200</option>
+                <option value="honda-civic">Honda Civic</option>
+                <option value="bmw-x5">BMW X5</option>
+              </select>
+
+              <label>Purpose</label>
+              <label><input type="radio" name="purpose" value="buy" required /> Buy a vehicle</label>
+              <label><input type="radio" name="purpose" value="test-drive" /> Request test drive</label>
+
+              <label><input type="checkbox" name="subscribe" value="yes" /> Subscribe to promotional offers</label>
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Type your query" required></textarea>
+
+              <button type="submit">Submit Inquiry</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    
+   <footer class="footer">
+      <div class="container grid-3">
+        <div>
+          <h3>Contact</h3>
+          <p>123 Colombo Road, Colombo, Sri Lanka</p>
+          <p>Tel: +94 11 123 4567 | +94 77 987 6543</p>
+          <p>Email: info@lankadrive.lk</p>
+        </div>
+        <div>
+          <h3>Follow Us</h3>
+          <p><a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">LinkedIn</a></p>
+        </div>
+        <div>
+          <h3>Newsletter</h3>
+          <form>
+            <input type="email" placeholder="Your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <p class="footer-note">&copy; 2025 LankaDrive Auto Sales (Pvt) Ltd</p>
+    </footer>	
+
+   </body>
+</html>
