@@ -1,20 +1,6 @@
-/* :link{
-    color: #ee1000;
-} */
- /* a:visited{
-    color: #ee1000;} */
-
-a:hover{
-    color: #ee1000;
-    background-color: black;
-    font-size: 30px;
-}    
-
-/* a:focus{
-    font-size: 30px;
-} */
-
-/* a:active{
-    color: #14ee00;
-    background-color: rgb(39, 12, 134);
-} */
+h2{
+    text-align: center;
+}
+right{
+    text-shadow: ;
+}
