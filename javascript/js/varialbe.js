@@ -65,5 +65,45 @@ if(marks>=90){
 }else if(marks>=50){
     console.log("D");
 }else{
-    console.log("F");   
+    console.log("F");    
 }
+
+//data types
+let age =23;
+console.log(typeof age);
+
+let name="mars tech";
+console.log(typeof name);
+
+let payment=true;
+console.log(typeof payment);    
+
+let yes=null;
+console.log(typeof yes);
+
+let notDefined;
+console.log(typeof notDefined);
+
+arithmetic operators
+let x=10 + 20;
+   console.log(x);
+
+let y=10 - 20;
+    console.log(y);
+
+let z=10 * 20;
+    console.log(z);  
+
+let a=10 / 20;
+    console.log(a);    
+
+let b=10 % 20;
+    console.log(b); 
+    
+let result=10;
+result++;
+console.log(result);
+
+let result2=10;
+result2--;
+console.log(result2);
