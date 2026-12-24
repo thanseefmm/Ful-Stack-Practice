@@ -4,12 +4,12 @@ let firstName="mars";
 let lastName="tech";
 console.log("My name is "+firstName+" "+lastName);
 
-let a=10;
-let b=20;
+let A=10;
+let B=20;
 console.log(a+b); 
 
 
-let payment=true;
+let spayment=true;
 
 if (payment==true){
     console.log("Payment received.");
@@ -84,7 +84,7 @@ console.log(typeof yes);
 let notDefined;
 console.log(typeof notDefined);
 
-arithmetic operators
+//arithmetic operators
 let x=10 + 20;
    console.log(x);
 
@@ -107,3 +107,55 @@ console.log(result);
 let result2=10;
 result2--;
 console.log(result2);
+
+
+//increment & decrement
+
+let points=1;
+
+points++
+
+let lang="mars tech";
+
+ console.log("hello"+lang+"!");
+ console.log(`hello ${lang}!`);
+
+ console.log(2026-1996);
+ console.log(2026-thas);
+
+ //retetionl opretors
+  console.log(10>5);
+  console.log(10<5);
+  console.log(10==5);
+  console.log(10!=5);
+  console.log(10>=5);
+  console.log(10<=5);
+  console.log(10==="5");
+
+
+//logical operators
+console.log(!true);//false
+console.log(!false);//true
+
+console.log(false || false);//false
+console.log(true || false);//true
+console.log(true || true);//true
+
+console.log(false && false);//false
+console.log(true && false);//false
+console.log(true && true);//true 
+ 
+console.log(!10);//false
+console.log(!"ok");//fasle
+console.log(!0);//true
+console.log(!null);//true
+
+console.log(10 || "ok");//10 true
+console.log("yes" || null);//yes true
+console.log("" || 25);//25 true
+console.log(undefined || "aadhila");//aadhila true
+
+console.log(10 && "ok");//ok true
+console.log("yes" && null);//null false
+console.log("" && 25);//"" false
+console.log(undefined && "aadhila");//undefined false
