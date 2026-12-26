@@ -159,3 +159,19 @@ console.log(10 && "ok");//ok true
 console.log("yes" && null);//null false
 console.log("" && 25);//"" false
 console.log(undefined && "aadhila");//undefined false
+
+
+Array
+
+let students=["aadhila","mohammed","sara","ali"];
+students.push("ahmed")
+
+
+console.log(students[0]);
+console.log(students[1]);
+console.log(students[2]);
+console.log(students[3]); 
+console.log(students[4]);
+console.log(students.length);
+console.log(`we have ${students.length} students in our class.`);
+
