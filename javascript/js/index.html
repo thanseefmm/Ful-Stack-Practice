@@ -6,8 +6,42 @@
     <title></title>
 </head>
 <body>
-    <script src="loop.js">
+    <!-- <h1 id="hi">hello world</h1>
+    <button onclick="change()">change</button> -->
+
+    <input id="num1" value="8">
+    <input id="num2" value="9">
+    <button onclick="add()">add</button>
+    <h2 id="result">result</h2>
+
+
+
+    <script>
+        // let h1=document.getElementById("hi");
+        // console.log(h1.textContent);
+        // function change(){
+        //    h1.textContent="bye world";
+        // }
+        
+        let num1=document.getElementById("num1");
+        let num2=document.getElementById("num2");
+        let total=document.getElementById("result");
+ 
+        function add(){
+            let box1value=Number(num1.value);
+            let box2value=Number(num2.value);
+            
+            let tot=box1value+box2value;
+            total.textContent=tot;
+            
+      
+        }
+        
+        
+        
+    
         
     </script>
+    
 </body>
 </html>
