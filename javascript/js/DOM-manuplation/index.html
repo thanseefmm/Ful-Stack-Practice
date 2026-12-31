@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <img id="image" src="log.png" alt="logo">
+
+    <div id="parent">
+        <p>one</p>
+    </div>
+    
+    <div id="toremove">
+        bye world
+    </div>
+
+
+
+    <script>
+        //attr
+        $("#image").attr("alt", "new logo");
+
+        //append
+        $("#parent").append("<p>two</p>");
+        $("#parent").append("<p>three</p>");
+
+        $("#parent").prepend("<p>zero</p>");
+
+        $("#toremove").remove();
+    </script>
+</body>
+</html>

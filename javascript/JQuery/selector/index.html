@@ -9,12 +9,45 @@
 <body>
     <div id="one">welcome</div>
     <div class="two">hello</div>
+    <p>pragraph 1 </p>
+    <p>pragraph 2</p><br>
 
+    <form action="">
+        <input type="text" placeholder="enter name"><br> <br>
+        <input type="password" placeholder="enter password">
+    </form>
+
+    <div class="container">
+        <p>paragraph 1</p>
+        <p>paragraph 2</p> 
+    </div>
+
+    <div class="parent">
+        <p>direct child</p>
+        <div>
+            <p>not a direct child</p>
+        </div>
+    </div>
     <script>
          //ID selector
         $("#one").text("welcome to mars tech");
+
          //Class selector
         $(".two").text("hello to mars tech");
+        $(".two").css("background-color","red");
+        $("p")
+
+        //element selector
+        // $("p").hide();
+
+        //attribute selector
+        $("[placeholder]").css("border","2px solid blue");
+
+        //descendant selector
+        $(".container p").css("color","red");
+
+        //child selector
+        $(".parent > p").css("font-weight","bold"); 
  
     </script>
 </body>
